@@ -2,7 +2,8 @@ import React from 'react';
 import { View, StatusBar, StyleSheet } from 'react-native';
 import { NavigationContainer } from '@react-navigation/native';
 import { SafeAreaProvider } from 'react-native-safe-area-context';
-import Task1Navigator from './src/task1/Task1Navigator';
+// import Task1Navigator from './src/task1/Task1Navigator';
+import Task2Navigator from './src/task2/Task2Navigator';
 
 export default function App() {
   return (
@@ -10,7 +11,8 @@ export default function App() {
       <SafeAreaProvider>
         <StatusBar barStyle="light-content" />
         <NavigationContainer>
-          <Task1Navigator />
+          {/* Switch to <Task1Navigator /> to run Task 1 */}
+          <Task2Navigator />
         </NavigationContainer>
       </SafeAreaProvider>
     </View>
